@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Lamborghini — The House of the Raging Bull</title>
+  <meta name="description" content="Automobili Lamborghini — Supercars de ultra alto rendimiento." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800;900&family=Barlow:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-left">
+      <button class="nav-menu-btn" id="menuToggle" aria-label="Menú">
+        <div class="ham-wrap"><span></span><span></span><span></span></div>
+        <span class="menu-label">MENÚ</span>
+      </button>
+    </div>
+    <div class="nav-center">
+      <a href="#inicio" class="nav-logo-link">
+        <img src="LAMBORGUINI/logo.png" alt="Lamborghini" class="nav-logo" />
+      </a>
+    </div>
+    <div class="nav-right">
+      <nav class="desktop-nav">
+        <a href="#modelos" class="dnav-link">MODELOS</a>
+        <a href="#galeria" class="dnav-link">GALERÍA</a>
+        <a href="#heritage" class="dnav-link">HISTORIA</a>
+        <a href="#contacto" class="dnav-link">CONTACTO</a>
+      </nav>
+      <button class="nav-icon-btn" aria-label="Configurador" id="configBtn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+        </svg>
+      </button>
+      <button class="nav-icon-btn" aria-label="Buscar" id="searchToggle">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.35-4.35" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Search overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <button class="search-close" id="searchClose">✕</button>
+    <div class="search-inner">
+      <span class="search-label">BUSCAR</span>
+      <input type="text" class="search-input" id="searchInput" placeholder="Escribe un modelo…" autocomplete="off" />
+      <div class="search-divider"></div>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu-close" id="menuClose">✕</button>
+    <img src="LAMBORGUINI/toroKLambo.png" alt="Toro" class="mm-logo" />
+    <nav class="mobile-nav-links">
+      <a href="#inicio" class="mnav-item" data-close>INICIO</a>
+      <a href="#modelos" class="mnav-item" data-close>MODELOS</a>
+      <a href="#galeria" class="mnav-item" data-close>GALERÍA</a>
+      <a href="#experiencia" class="mnav-item" data-close>EXPERIENCIA</a>
+      <a href="#heritage" class="mnav-item" data-close>HISTORIA</a>
+      <a href="#contacto" class="mnav-item" data-close>CONTACTO</a>
+    </nav>
+    <div class="mm-footer">
+      <span>© 2026 Automobili Lamborghini S.p.A.</span>
+    </div>
+  </div>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero" id="inicio">
+    <div class="hero-track" id="heroTrack">
+
+      <div class="hero-slide active" data-model="FENOMENO ROASTER" data-sub="LAMBORGHINI">
+        <div class="hero-bg" style="background-image:url('LAMBORGUINI/hero-optim.jpg')"></div>
+      </div>
+      <div class="hero-slide" data-model="REVUELTO" data-sub="LAMBORGHINI">
+        <div class="hero-bg" style="background-image:url('LAMBORGUINI/laborguini02.jpg')"></div>
+      </div>
+      <div class="hero-slide" data-model="LAMBORGHINI TEMERARIO" data-sub="LAMBORGHINI">
+        <div class="hero-bg" style="background-image:url('LAMBORGUINI/cover_models.jpg')"></div>
+      </div>
+      <div class="hero-slide" data-model="LAMBORGHINI SC18" data-sub="SUPER SUV">
+        <div class="hero-bg" style="background-image:url('LAMBORGUINI/wp9024901-4k-lamborghini-sian-wallpapers.jpg')">
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <span class="hero-eyebrow" id="heroEyebrow">LAMBORGHINI</span>
+      <h1 class="hero-title" id="heroTitle">FENÓMENO<br>ROADSTER</h1>
+      <a href="#modelos" class="btn-discover" id="heroBtn">
+        <span class="btn-discover-text">DESCUBRIR MÁS</span>
+        <span class="btn-arrow">→</span>
+      </a>
+    </div>
+
+    <div class="hero-ui">
+      <div class="hero-progress-bar">
+        <div class="hero-progress-fill" id="heroFill"></div>
+      </div>
+      <div class="hero-counter">
+        <span id="heroCurrent">01</span><span class="hc-sep">/</span><span class="hc-total">04</span>
+      </div>
+      <div class="hero-arrows">
+        <button class="harrow" id="heroPrev">←</button>
+        <button class="harrow" id="heroNext">→</button>
+      </div>
+    </div>
+
+    <div class="scroll-cue">
+      <div class="sc-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ══ STATS ══ -->
+  <section class="stats-strip" id="stats">
+    <div class="stat-item"><span class="sn" data-target="830">0</span><span class="su">CV</span><span
+        class="sl">Potencia</span></div>
+    <div class="sd"></div>
+    <div class="stat-item"><span class="sn" data-target="350">0</span><span class="su">km/h</span><span
+        class="sl">Velocidad Máx.</span></div>
+    <div class="sd"></div>
+    <div class="stat-item"><span class="sn decimal" data-target="2.8">0</span><span class="su">seg</span><span
+        class="sl">0–100 km/h</span></div>
+    <div class="sd"></div>
+    <div class="stat-item"><span class="sn" data-target="61">0</span><span class="su">años</span><span class="sl">De
+        Legado</span></div>
+  </section>
+
+  <!-- ══ MODELOS ══ -->
+  <section class="section" id="modelos">
+    <div class="section-header reveal">
+      <span class="section-label">COLECCIÓN 2026</span>
+      <h2 class="section-title">NUESTROS MODELOS</h2>
+    </div>
+
+    <div class="models-grid">
+
+      <article class="model-card reveal" id="mc-aventador">
+        <div class="mc-img-wrap">
+          <img src="LAMBORGUINI/LamborguiniAventador.jpg" alt="Aventador SVJ" loading="lazy" />
+          <div class="mc-overlay"></div>
+          <span class="mc-badge">BERLINETTA</span>
+        </div>
+        <div class="mc-info">
+          <h3>AVENTADOR SVJ</h3>
+          <p>V12 · 760 CV · 0–100 en 2.8s</p>
+          <a href="#galeria" class="mc-cta">EXPLORAR →</a>
+        </div>
+      </article>
+
+      <article class="model-card reveal" id="mc-huracan">
+        <div class="mc-img-wrap">
+          <img src="LAMBORGUINI/lambo.jpeg" alt="Huracán EVO" loading="lazy" />
+          <div class="mc-overlay"></div>
+          <span class="mc-badge">SPIDER</span>
+        </div>
+        <div class="mc-info">
+          <h3>HURACÁN EVO</h3>
+          <p>V10 · 640 CV · 325 km/h</p>
+          <a href="#galeria" class="mc-cta">EXPLORAR →</a>
+        </div>
+      </article>
+
+      <article class="model-card reveal" id="mc-urus">
+        <div class="mc-img-wrap">
+          <img src="LAMBORGUINI/LAMBOuRUS.jpg" alt="Urus S" loading="lazy" />
+          <div class="mc-overlay"></div>
+          <span class="mc-badge">SUPER SUV</span>
+        </div>
+        <div class="mc-info">
+          <h3>URUS S</h3>
+          <p>V8 Biturbo · 666 CV · 305 km/h</p>
+          <a href="#galeria" class="mc-cta">EXPLORAR →</a>
+        </div>
+      </article>
+
+      <article class="model-card reveal" id="mc-sian">
+        <div class="mc-img-wrap">
+          <img src="LAMBORGUINI/lamborghini-sian.jpg" alt="Sián FKP 37" loading="lazy" />
+          <div class="mc-overlay"></div>
+          <span class="mc-badge">HÍBRIDO</span>
+        </div>
+        <div class="mc-info">
+          <h3>SIÁN FKP 37</h3>
+          <p>V12 Híbrido · 819 CV · 350 km/h</p>
+          <a href="#galeria" class="mc-cta">EXPLORAR →</a>
+        </div>
+      </article>
+
+      <article class="model-card wide reveal" id="mc-revuelto">
+        <div class="mc-img-wrap">
+          <img src="LAMBORGUINI/laborguini02.jpg" alt="Revuelto" loading="lazy" />
+          <div class="mc-overlay"></div>
+          <span class="mc-badge">FLAGSHIP</span>
+        </div>
+        <div class="mc-info">
+          <h3>REVUELTO</h3>
+          <p>V12 HPEV · 1001 CV · La era de la electrificación</p>
+          <a href="#galeria" class="mc-cta">EXPLORAR →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ══ PROMO CINEMATIC ══ -->
+  <section class="promo-full" id="experiencia">
+    <div class="promo-bg" style="background-image:url('LAMBORGUINI/adrian-newell-7vIqLitLbT0-unsplash.jpg')"></div>
+    <div class="promo-overlay"></div>
+    <div class="promo-content reveal">
+      <span class="section-label" style="color:#d4af37">LA EXPERIENCIA</span>
+      <h2 class="promo-title">MÁS QUE UN<br>AUTOMÓVIL</h2>
+      <p class="promo-text">Cada Lamborghini es una obra maestra de ingeniería italiana, creada para quienes desafían
+        los límites.</p>
+      <a href="#contacto" class="btn-gold">RESERVAR EXPERIENCIA</a>
+    </div>
+  </section>
+
+  <!-- ══ GALERÍA ══ -->
+  <section class="section" id="galeria">
+    <div class="section-header reveal">
+      <span class="section-label">GALERÍA</span>
+      <h2 class="section-title">ARTE EN MOVIMIENTO</h2>
+    </div>
+
+    <!-- Tabs -->
+    <div class="gallery-tabs reveal">
+      <button class="gtab active" data-filter="all">TODOS</button>
+      <button class="gtab" data-filter="road">CARRETERA</button>
+      <button class="gtab" data-filter="detail">DETALLE</button>
+      <button class="gtab" data-filter="night">NOCHE</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+
+      <div class="gcard" data-cat="road" id="gi1">
+        <div class="gcard-img"><img src="LAMBORGUINI/krish-parmar-I70_S2OkWM4-unsplash.jpg" alt="Lamborghini en pista"
+            loading="lazy" /></div>
+        <div class="gcard-info"><span class="gcard-tag">CARRETERA</span><span class="gcard-name">En Pista</span></div>
+      </div>
+
+      <div class="gcard" data-cat="detail" id="gi2">
+        <div class="gcard-img"><img src="LAMBORGUINI/toni-zaat-T8EuwT8ZEnI-unsplash.jpg" alt="Detalle Lamborghini"
+            loading="lazy" /></div>
+        <div class="gcard-info"><span class="gcard-tag">DISEÑO</span><span class="gcard-name">Detalle Puro</span></div>
+      </div>
+
+      <div class="gcard" data-cat="night" id="gi3">
+        <div class="gcard-img"><img src="LAMBORGUINI/wp4306650-neon-lamborghini-wallpapers.jpg" alt="Lamborghini neon"
+            loading="lazy" /></div>
+        <div class="gcard-info"><span class="gcard-tag">NOCHE</span><span class="gcard-name">Neon Dreams</span></div>
+      </div>
+
+      <div class="gcard" data-cat="road" id="gi4">
+        <div class="gcard-img"><img src="LAMBORGUINI/ryno-marais-h7RFz40yrJI-unsplash.jpg" alt="Lamborghini carretera"
+            loading="lazy" /></div>
+        <div class="gcard-info"><span class="gcard-tag">CARRETERA</span><span class="gcard-name">Velocidad Pura</span>
+        </div>
+      </div>
+
+      <div class="gcard" data-cat="detail" id="gi5">
+        <div class="gcard-img"><img src="LAMBORGUINI/toni-zaat-h1I6_kwAtLU-unsplash.jpg" alt="Lamborghini lateral"
+            loading="lazy" /></div>
+        <div class="gcard-info"><span class="gcard-tag">LATERAL</span><span class="gcard-name">Perfil Icónico</span>
+        </div>
+      </div>
+
+      <div class="gcard" data-cat="night" id="gi6">
+        <div class="gcard-img"><img src="LAMBORGUINI/wp6143595-neon-lamborghini-hd-wallpapers.jpg"
+            alt="Lamborghini neon HD" loading="lazy" /></div>
+        <div class="gcard-info"><span class="gcard-tag">NOCHE</span><span class="gcard-name">Neon HD</span></div>
+      </div>
+
+      <div class="gcard" data-cat="road" id="gi7">
+        <div class="gcard-img"><img src="LAMBORGUINI/wp9026757-4k-cars-lamborghini-wallpapers.jpg" alt="Lamborghini 4K"
+            loading="lazy" /></div>
+        <div class="gcard-info"><span class="gcard-tag">4K</span><span class="gcard-name">Ultra HD</span></div>
+      </div>
+
+      <div class="gcard" data-cat="detail" id="gi8">
+        <div class="gcard-img"><img src="LAMBORGUINI/wp4459438-lamborghini-car-hd-4k-wallpapers.jpg"
+            alt="Lamborghini HD" loading="lazy" /></div>
+        <div class="gcard-info"><span class="gcard-tag">DETALLE</span><span class="gcard-name">Diseño Total</span></div>
+      </div>
+
+      <div class="gcard" data-cat="road" id="gi9">
+        <div class="gcard-img"><img src="LAMBORGUINI/wp9166836-4k-cars-lamborghini-wallpapers.jpg"
+            alt="Lamborghini supercar" loading="lazy" /></div>
+        <div class="gcard-info"><span class="gcard-tag">SUPERCAR</span><span class="gcard-name">Potencia Italiana</span>
+        </div>
+      </div>
+
+      <div class="gcard" data-cat="detail" id="gi10">
+        <div class="gcard-img"><img src="LAMBORGUINI/wp9166854-4k-cars-lamborghini-wallpapers.jpg"
+            alt="Lamborghini detail" loading="lazy" /></div>
+        <div class="gcard-info"><span class="gcard-tag">PREMIUM</span><span class="gcard-name">Líneas Afiladas</span>
+        </div>
+      </div>
+
+      <div class="gcard" data-cat="night" id="gi11">
+        <div class="gcard-img"><img src="LAMBORGUINI/wp9166877-4k-cars-lamborghini-wallpapers.jpg"
+            alt="Lamborghini night" loading="lazy" /></div>
+        <div class="gcard-info"><span class="gcard-tag">NOCHE</span><span class="gcard-name">Dominio Nocturno</span>
+        </div>
+      </div>
+
+      <div class="gcard" data-cat="road" id="gi12">
+        <div class="gcard-img"><img src="LAMBORGUINI/wp4995163-lamborghini-reventon-supercar-wallpapers.jpg"
+            alt="Lamborghini Reventon" loading="lazy" /></div>
+        <div class="gcard-info"><span class="gcard-tag">REVENTÓN</span><span class="gcard-name">El Arma Final</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose">✕</button>
+    <button class="lb-arrow lb-prev" id="lbPrev">←</button>
+    <img src="" alt="" class="lb-img" id="lbImg" />
+    <button class="lb-arrow lb-next" id="lbNext">→</button>
+    <span class="lb-counter" id="lbCounter"></span>
+  </div>
+
+  <!-- ══ HERITAGE ══ -->
+  <section class="heritage" id="heritage">
+    <div class="heritage-text reveal">
+      <span class="section-label">DESDE 1963</span>
+      <h2 class="heritage-title">EL TORO<br>RAMPANTE</h2>
+      <p class="heritage-desc">Fundada por Ferruccio Lamborghini en Sant'Agata Bolognese, Italia. Seis décadas
+        definiendo el concepto de superdeportivo con pasión italiana y audacia sin límites.</p>
+      <div class="timeline">
+        <div class="tl-item"><span class="tl-year">1963</span><span class="tl-event">Fundación de Automobili
+            Lamborghini</span></div>
+        <div class="tl-item"><span class="tl-year">1966</span><span class="tl-event">Lanzamiento del icónico
+            Miura</span></div>
+        <div class="tl-item"><span class="tl-year">1974</span><span class="tl-event">El legendario Countach</span></div>
+        <div class="tl-item"><span class="tl-year">2001</span><span class="tl-event">Adquisición por Grupo
+            Volkswagen</span></div>
+        <div class="tl-item"><span class="tl-year">2023</span><span class="tl-event">Era de la electrificación
+            híbrida</span></div>
+      </div>
+    </div>
+    <div class="heritage-visual reveal">
+      <img src="LAMBORGUINI/wp9166871-4k-cars-lamborghini-wallpapers.jpg" alt="Lamborghini heritage" loading="lazy" />
+      <div class="hv-badge">
+        <img src="LAMBORGUINI/toroKLambo.png" alt="Toro Rampante" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACTO ══ -->
+  <section class="contact-section" id="contacto">
+    <div class="contact-bg" style="background-image:url('LAMBORGUINI/wp8226415-lamborghini-desktop-4k-wallpapers.jpg')">
+    </div>
+    <div class="contact-overlay"></div>
+    <div class="contact-content">
+      <div class="contact-head reveal">
+        <span class="section-label" style="color:#d4af37">CONTÁCTANOS</span>
+        <h2 class="contact-title">VIVE LA<br>EXPERIENCIA</h2>
+        <p>Reserve una cita con nuestros especialistas.</p>
+      </div>
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group"><label for="firstName">NOMBRE</label><input type="text" id="firstName"
+              placeholder="Tu nombre" required /></div>
+          <div class="form-group"><label for="lastName">APELLIDO</label><input type="text" id="lastName"
+              placeholder="Tu apellido" /></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label for="email">EMAIL</label><input type="email" id="email"
+              placeholder="tu@email.com" required /></div>
+          <div class="form-group"><label for="phone">TELÉFONO</label><input type="tel" id="phone"
+              placeholder="+52 000 000 0000" /></div>
+        </div>
+        <div class="form-group full">
+          <label for="interest">MODELO DE INTERÉS</label>
+          <select id="interest">
+            <option value="">Seleccionar modelo…</option>
+            <option>Aventador SVJ</option>
+            <option>Huracán EVO</option>
+            <option>Urus S</option>
+            <option>Sián FKP 37</option>
+            <option>Revuelto</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label for="message">MENSAJE</label>
+          <textarea id="message" placeholder="¿Cómo podemos ayudarte?" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn-submit" id="submitBtn">ENVIAR SOLICITUD →</button>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <div class="fs-icon">✓</div>
+        <h3>¡Gracias por contactarnos!</h3>
+        <p>Nos pondremos en contacto contigo en las próximas 24 horas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="footer-hero">
+      <img src="LAMBORGUINI/wp9166877-4k-cars-lamborghini-wallpapers.jpg" alt="Lamborghini footer" loading="lazy" />
+      <div class="fh-overlay"></div>
+      <div class="fh-content">
+        <div class="fh-brand">
+          <img src="LAMBORGUINI/toroKLambo.png" alt="Toro Rampante" class="fh-bull" />
+          <span class="fh-wordmark">AUTOMOBILI LAMBORGHINI</span>
+        </div>
+        <p class="fh-tagline">THE HOUSE OF THE RAGING BULL</p>
+        <div class="fh-socials">
+          <a href="#" class="fs-btn" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <circle cx="12" cy="12" r="5" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+          <a href="#" class="fs-btn" aria-label="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path
+                d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" />
+              <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+          <a href="#" class="fs-btn" aria-label="Twitter/X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.264 5.633 5.9-5.633Zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-main">
+      <div class="footer-col">
+        <span class="fc-title">MODELOS</span>
+        <a href="#modelos">Aventador SVJ</a>
+        <a href="#modelos">Huracán EVO</a>
+        <a href="#modelos">Urus S</a>
+        <a href="#modelos">Sián FKP 37</a>
+        <a href="#modelos">Revuelto</a>
+      </div>
+      <div class="footer-col">
+        <span class="fc-title">EXPLORAR</span>
+        <a href="#galeria">Galería</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#heritage">Historia</a>
+        <a href="#stats">Rendimiento</a>
+      </div>
+      <div class="footer-col">
+        <span class="fc-title">SERVICIOS</span>
+        <a href="#contacto">Configurador</a>
+        <a href="#contacto">Test Drive</a>
+        <a href="#contacto">Distribuidores</a>
+        <a href="#contacto">Servicio Técnico</a>
+      </div>
+      <div class="footer-col">
+        <span class="fc-title">LEGAL</span>
+        <a href="#">Aviso de Privacidad</a>
+        <a href="#">Términos de Uso</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Automobili Lamborghini S.p.A. — Sant'Agata Bolognese, Italia. Todos los derechos reservados.</p>
+      <p class="footer-bottom-right">THE RAGING BULL</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+
+  <!-- ══ CHATBOT WIDGET ══ -->
+  <div class="chat-widget" id="chatWidget">
+
+    <!-- Toggle Button -->
+    <button class="chat-toggle" id="chatToggle" aria-label="Abrir chat">
+      <img src="LAMBORGUINI/logo.png" alt="" class="chat-toggle-logo" />
+      <svg class="chat-icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2.2">
+        <path d="M18 6 6 18M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Chat Panel -->
+    <div class="chat-panel" id="chatPanel">
+
+      <!-- Header -->
+      <div class="chat-header">
+        <div class="chat-header-left">
+          <img src="LAMBORGUINI/logo.png" alt="" class="chat-avatar" />
+          <div>
+            <span class="chat-title">LAMBORGHINI AI</span>
+            <span class="chat-status connected" id="chatStatus">● En línea</span>
+          </div>
+        </div>
+        <button class="chat-clear-btn" id="chatClear" title="Limpiar conversación">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="3 6 5 6 21 6" />
+            <path d="M19 6l-1 14H6L5 6" />
+            <path d="M10 11v6M14 11v6" />
+            <path d="M9 6V4h6v2" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Messages -->
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-msg bot">
+          <span>¡Hola! Soy el asistente Lamborghini. ¿En qué puedo ayudarte?
+        </div>
+
+        <!-- Quick chips -->
+        <div class="chat-suggestions" id="chatSuggestions">
+          <button class="chat-chip" data-msg="¿Qué modelos tienen disponibles?">🚗 Modelos</button>
+          <button class="chat-chip" data-msg="¿Cuál es el precio del Aventador SVJ?">Aventador</button>
+          <button class="chat-chip" data-msg="¿Cómo agendo un test drive?">Test Drive</button>
+          <button class="chat-chip" data-msg="Cuéntame sobre el Urus S">Urus S</button>
+        </div>
+
+        <!-- Input bar -->
+        <div class="chat-input-bar">
+          <!-- File upload -->
+          <label class="chat-file-btn" for="chatFile" title="Subir archivo (PDF, DOCX, TXT)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path
+                d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48" />
+            </svg>
+            <input type="file" id="chatFile" accept=".pdf,.docx,.txt" style="display:none" />
+          </label>
+          <input type="text" class="chat-input" id="chatInput" placeholder="Escribe tu pregunta…" autocomplete="off" />
+          <button class="chat-send" id="chatSend" aria-label="Enviar">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="m22 2-7 20-4-9-9-4 20-7z" />
+              <path d="M22 2 11 13" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- File preview -->
+        <div class="chat-file-preview" id="chatFilePreview" style="display:none">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+          </svg>
+          <span id="chatFileName">archivo.pdf</span>
+          <button id="chatFileRemove" aria-label="Quitar archivo">✕</button>
+        </div>
+
+      </div>
+    </div>
+
+</body>
+
+</html>
